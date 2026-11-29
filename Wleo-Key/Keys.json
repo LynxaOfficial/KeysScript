@@ -3,5 +3,11 @@
     "tier": "premium",
     "hwid": "*",
     "expires": "2026-12-06T23:59:59Z"
+  },
+  "STKH-BPT7-245X-3VGS": {
+    "hwid": "*",
+    "tier": "premium",
+    "created": 1795965547,
+    "expires": 1821885547
   }
 }
