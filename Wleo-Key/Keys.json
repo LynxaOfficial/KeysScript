@@ -15,5 +15,11 @@
     "tier": "free",
     "created": 1795962190,
     "expires": 1796566990
+  },
+  "STKH-WT9J-M75R-VRUW": {
+    "hwid": "*",
+    "tier": "premium",
+    "created": 1795962220,
+    "expires": 1803738220
   }
 }
