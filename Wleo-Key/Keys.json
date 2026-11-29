@@ -4,12 +4,6 @@
     "hwid": "*",
     "expires": "2026-12-06T23:59:59Z"
   },
-  "STKH-39M9-FQJU-GGKE": {
-    "hwid": "*",
-    "tier": "free",
-    "created": 1795962190,
-    "expires": 1796566990
-  },
   "STKH-WT9J-M75R-VRUW": {
     "hwid": "*",
     "tier": "premium",
