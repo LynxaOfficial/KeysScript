@@ -3,11 +3,5 @@
     "tier": "premium",
     "hwid": "*",
     "expires": "2026-12-06T23:59:59Z"
-  },
-  "STKH-WT9J-M75R-VRUW": {
-    "hwid": "*",
-    "tier": "premium",
-    "created": 1795962220,
-    "expires": 1803738220
   }
 }
