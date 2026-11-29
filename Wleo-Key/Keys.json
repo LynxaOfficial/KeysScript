@@ -3,5 +3,11 @@
     "tier": "premium",
     "hwid": "*",
     "expires": "2026-12-06T23:59:59Z"
+  },
+  "STKH-FYCB-X7GN-VRXZ": {
+    "hwid": "*",
+    "tier": "free",
+    "created": 1795962175,
+    "expires": 1796566975
   }
 }
