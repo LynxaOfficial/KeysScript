@@ -3,5 +3,11 @@
     "tier": "premium",
     "hwid": "*",
     "expires": "2026-12-06T23:59:59Z"
+  },
+  "STKH-VBRC-ZNRG-G5NL": {
+    "hwid": "*",
+    "tier": "free",
+    "created": 1795965527,
+    "expires": 1796570327
   }
 }
