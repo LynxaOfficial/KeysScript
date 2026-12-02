@@ -33,7 +33,7 @@ local SCRIPTS = {
     -- === By PLACE ID (spesifik 1 map) ===
     [136801880565837] = {
         name       = "Flick Hub",
-        url        = loadstring(game:HttpGet("https://wleohub-loader.vercel.app/raw/Flick.lua?key=8f3a2c9e1b7d4f6a0c5e8b2d9f1a3c6e4b7d0f2a5c8e1b4d7f0a3c6e9b2d5f8a&sig=4d9a0f2deaa192a05ba0efa8eb2c4cb7c3ce7637f40ebc6beff19b90d91d36bd"))()",
+        url        = "loadstring(game:HttpGet("https://wleohub-loader.vercel.app/raw/Flick.lua?key=8f3a2c9e1b7d4f6a0c5e8b2d9f1a3c6e4b7d0f2a5c8e1b4d7f0a3c6e9b2d5f8a&sig=4d9a0f2deaa192a05ba0efa8eb2c4cb7c3ce7637f40ebc6beff19b90d91d36bd"))()",
         requireKey = true,
         version    = "1.0.0",
     },
