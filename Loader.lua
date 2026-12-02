@@ -7,11 +7,11 @@
 
  USAGE (cukup satu baris ini):
 
-   loadstring(game:HttpGet("URL_RAW_LOADER.lua"))().Start()
+   loadstring(game:HttpGet("https://raw.githubusercontent.com/LynxaOfficial/KeysScript/main/Loader.lua"))().Start()
 
  Atau panggil manual dari script lain:
 
-   local Loader = loadstring(game:HttpGet("URL_RAW_LOADER.lua"))()
+   local Loader = loadstring(game:HttpGet("https://raw.githubusercontent.com/LynxaOfficial/KeysScript/main/Loader.lua"))()
    Loader.Start()
 
  Tambahan:
